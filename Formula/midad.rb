@@ -7,28 +7,28 @@
 class Midad < Formula
   desc "A Markdown file that runs"
   homepage "https://github.com/midadlang/midad"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/midadlang/midad/releases/download/v#{version}/midad-aarch64-apple-darwin.tar.gz"
-      sha256 "1a693d4b327998398257c18ca2a2139b9abfb8a61464a60e1750951a5e2342ac"
+      sha256 "dcc20ecdb0a51a96eb58fc6ea6538d4585cb94d650e252b47319c30b04de0bd5"
     end
     on_intel do
       url "https://github.com/midadlang/midad/releases/download/v#{version}/midad-x86_64-apple-darwin.tar.gz"
-      sha256 "bd8f3a76d920d6423e2b0543587434361fe38714b161de16450258f4ca4a4a92"
+      sha256 "ad4377208588145d2a93589b0e5af90e33acaed592bc70647a303dde03ca4fff"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/midadlang/midad/releases/download/v#{version}/midad-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "55e078f6122d401d258092ab79019cb3b349dd2e28b15ca240ac7d88d99c3c3f"
+      sha256 "175f0134dd63710b41efaae5827d28611742148ecc2502161eae5a88db2f671f"
     end
     on_intel do
       url "https://github.com/midadlang/midad/releases/download/v#{version}/midad-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a7e28d284d612f5ec80ab7c0378c960b47669f0fd5bff3f9b1a4baee2462d84d"
+      sha256 "f24a3c5a3ec0ef14fe1e2f777ff2578b74f518de6eb1c8b29179960a733dd5df"
     end
   end
 
